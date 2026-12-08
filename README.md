@@ -3,6 +3,7 @@
 Este projeto é um sistema para gestão de uma escola, permitindo o controle de alunos, professores, cursos, disciplinas e matrículas.  
 O objetivo é organizar as informações acadêmicas, facilitando o gerenciamento de cursos e o acompanhamento dos alunos.
 
+*Projeto Acadêmico*
 
   Tecnologias Utilizadas
 
